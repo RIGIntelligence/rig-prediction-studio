@@ -1,0 +1,30 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Next
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# Local data stores (the studio writes JSONL/SQLite here)
+evidence_store/
+*.db
+*.sqlite
+*.jsonl
+ui/public/_local/
+
+# OS
+.DS_Store
