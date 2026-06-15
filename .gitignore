@@ -28,3 +28,9 @@ ui/public/_local/
 
 # OS
 .DS_Store
+dist/
+build/
+venv/
+*.log
+.turbo/
+.cache/
