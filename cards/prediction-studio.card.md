@@ -156,8 +156,8 @@ formulas), `missing_info.py` (already ranks gaps), the kernel calibration table.
 
 ## BLOCK 7 — CONTEXT
 Consensus research review (518→189→50 papers): Gneiting & Raftery 2007, Atanasov 2017,
-Paleka 2024. Engine derived in `engine/core.py`. Inventory:
-`Startup-Intelligence-OS/docs/assessment/2026-06-02-studio-inventory.md`.
+Paleka 2024. Engine derived in `engine/core.py`. Originally extracted and unified from
+four internal RIG studio sources during a 2026-06-02 inventory.
 
 ---
 

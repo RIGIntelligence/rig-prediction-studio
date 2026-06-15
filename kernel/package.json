@@ -2,6 +2,7 @@
   "name": "@phronema/prediction-studio",
   "version": "0.1.0",
   "description": "Calibration engine: Brier score, log-loss, 10-bucket calibration, outcome resolution.",
+  "license": "MIT",
   "type": "module",
   "main": "index.mjs"
 }
